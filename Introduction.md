@@ -7,7 +7,7 @@ MozArchiver provides two new options of file type in the Save As dialog box:
 
 **Web Archive, MAFF zipped**
 
-This option saves one or more pages inside a single MAFF archive. MAFF archives are compressed using the universal, cross-platform ZIP specification for saving multiple files in one archive.
+This option saves one or more pages inside a single [MAFF](http://maf.mozdev.org/maff-file-format.html) archive. MAFF archives are compressed using the universal, cross-platform ZIP specification for saving multiple files in one archive.
 
 MAFF archives can be opened in the browser. If multiple tabs were saved, opening a MAFF archive opens all the tabs, exactly the way they were when they were saved.
 
