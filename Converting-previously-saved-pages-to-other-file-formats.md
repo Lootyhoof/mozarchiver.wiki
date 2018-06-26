@@ -13,11 +13,11 @@ When converting a web page that is not stored in an archive, the following infor
 When converting a web archive to another archive format, all the information that is supported by the destination file format is preserved.
 
 ## Converting multiple pages
-If you have many saved pages that you want to convert to another file format, you can use the __Saved Pages Conversion Wizard__. You can start the wizard using the **Tools » MozArchiver » Convert Saved Pages** menu item. If the **MozArchiver** sub-menu is hidden, you must first enable it from the interface options.
+If you have many saved pages that you want to convert to another file format, you can use the __Saved Pages Conversion Wizard__. You can start the wizard using the **Tools » MozArchiver » Convert Saved Pages** menu item. If the **MozArchiver** sub-menu is hidden, you must first enable it from the [interface](https://github.com/Lootyhoof/mozarchiver/wiki/Options#interface) options.
 
 **Important considerations**: The wizard allows you to convert all the pages located in one folder, optionally including all its sub-folders. The wizard automates the manual tasks of opening each page and saving them using another file format. When using the conversion wizard, the following information must be considered:
 
-* The wizard operates on multiple files, but the results for each file are equivalent to converting a single page by opening and saving it manually. The information about the original location is preserved, and the faithfulness of the resulting converted pages depends on the destination file formats and the current options.
+* The wizard operates on multiple files, but the results for each file are equivalent to converting a single page by opening and saving it manually. The information about the original location is preserved, and the faithfulness of the resulting converted pages depends on the destination file formats and the current [options](https://github.com/Lootyhoof/mozarchiver/wiki/Options).
 * If you want to convert from MHTML to another file format, like MAFF, and you have installed the UnMHT extension, you must disable it for the duration of the conversion process.
 * The wizard only operates on one page for each file. If you want to convert from a multi-page MAFF archive to another file format, you should extract the archive first, using an ordinary ZIP utility. If you want, you can then convert the resulting complete web pages to MHTML using the conversion wizard.
 * If you are converting from a web archive format, ensure you have enough free space in your temporary folder, since the archives are normally extracted to the temporary folder before conversion.
@@ -35,9 +35,9 @@ The selected source format determines how the wizard will look for source files.
 
 If you are using your browser in a language other than English, the recognition of additional support folder suffixes will be enabled. For example, if you are using your browser in French, a support folder named `Page_fichiers` is recognized, in addition to the English `Page_files`.
 
-If you previously saved pages using a browser in a different language than the current one, the support folder names may not be recognized correctly, and you might have to adjust the list of recognized suffixes in the internal configuration settings.
+If you previously saved pages using a browser in a different language than the current one, the support folder names may not be recognized correctly, and you might have to adjust the list of recognized suffixes in the [internal configuration settings](https://github.com/Lootyhoof/mozarchiver/wiki/Internal-configuration-settings).
 
-The selected destination format determines how the wizard will assign the output file names. The extension in the source file name, if present, is always replaced with the correct extension for the destination file format. For MHTML, the internal configuration settings determine whether the `.mht` or `.mhtml` extension is used.
+The selected destination format determines how the wizard will assign the output file names. The extension in the source file name, if present, is always replaced with the correct extension for the destination file format. For MHTML, the [internal configuration settings](https://github.com/Lootyhoof/mozarchiver/wiki/Internal-configuration-settings) determine whether the `.mht` or `.mhtml` extension is used.
 
 ![Destination Folders](https://i.imgur.com/PAfgnlT.png)
 
@@ -45,7 +45,7 @@ The selected destination format determines how the wizard will assign the output
 
 You may also choose to place the converted files in the same folder as the original files. Each converted file will be placed in the same folder as its original, with the same file name but with a different extension. In that case, after conversion you may want to move the originals manually, by selecting a folder that will be used as a bin for the original files that have been successfully converted.
 
-If you are converting from the MAFF file format and use of the "jar:" protocol is enabled in the internal configuration settings, you will not be able to move the source files to another folder, since the browser will lock the files in place until it is closed. If you want to move the source files when converting from MAFF to another format, you should disable the use of the "jar:" protocol for the duration of the conversion process.
+If you are converting from the MAFF file format and use of the "jar:" protocol is enabled in the [internal configuration settings](https://github.com/Lootyhoof/mozarchiver/wiki/Internal-configuration-settings), you will not be able to move the source files to another folder, since the browser will lock the files in place until it is closed. If you want to move the source files when converting from MAFF to another format, you should disable the use of the "jar:" protocol for the duration of the conversion process.
 
 The conversion wizard will never delete or overwrite the source files. Since in unusual cases the converted pages may not be entirely faithful to the original, you should always keep a backup of your source files, even after a successful conversion.
 
