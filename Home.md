@@ -16,6 +16,6 @@ Welcome to the MozArchiver wiki, where you can find documentation for the MozArc
   * [Actions](https://github.com/Lootyhoof/mozarchiver/wiki/Options#actions)
 * [Internal configuration settings](https://github.com/Lootyhoof/mozarchiver/wiki/Internal-configuration-settings)
 
-For further information on the MAFF format, please check the [official documentation](http://maf.mozdev.org/maff-file-format.html).
+For further information on the MAFF format, please check the [official documentation](https://www.amadzone.org/mozilla-archive-format/maff-specification.html).
 
 _Note that the information provided in these pages has mostly been scraped from [maf.mozdev.org](http://maf.mozdev.org/documentation.html) and made relevant to MozArchiver; as such, credit for most of this documentation should be given to the original authors._
